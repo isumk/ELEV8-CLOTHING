@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - ELEV8</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">ELEV8</a>
+                
+                <nav id="main-nav">
+                    <a href="index.html">Home</a>
+                    <a href="shop.html">Shop</a>
+                    <a href="about.html">About</a>
+                    <a href="contact.html" style="color: var(--elev8-accent-blue); font-weight: 600;">Contact</a>
+                </nav>
+
+                <div class="header-icons">
+                    <button class="icon-btn" title="Search">
+                        <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                        </svg>
+                    </button>
+                    <button class="icon-btn" title="Wishlist">
+                        <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                        </svg>
+                    </button>
+                    <button class="icon-btn" title="Cart" onclick="window.location.href='cart.html'">
+                        <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
+                        </svg>
+                        <span id="cart-count" class="cart-counter hidden">0</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section style="background: linear-gradient(135deg, var(--elev8-dark-blue) 0%, #185fa5 100%); color: white; padding: 3rem 0; text-align: center;">
+        <div class="container">
+            <h1>Get in Touch</h1>
+            <p style="color: rgba(255, 255, 255, 0.9); margin-top: 0.5rem;">We'd love to hear from you. Let's elevate together.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem;">
+                <!-- Contact Form -->
+                <div>
+                    <h2 class="text-primary mb-4">Send us a Message</h2>
+                    
+                    <form style="background: var(--elev8-light-gray); padding: 2rem; border-radius: 0.5rem;">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Phone (optional)</label>
+                            <input type="tel" id="phone">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <select id="subject" required>
+                                <option value="">Select a subject</option>
+                                <option value="order">Order Inquiry</option>
+                                <option value="shipping">Shipping Question</option>
+                                <option value="returns">Returns & Exchanges</option>
+                                <option value="feedback">Product Feedback</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="5" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary w-full">Send Message</button>
+                    </form>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h2 class="text-primary mb-4">Contact Information</h2>
+                    
+                    <div class="card mb-4">
+                        <h4 class="text-primary mb-2">📍 Address</h4>
+                        <p>ELEV8 Headquarters<br>123 Fitness Avenue<br>Performance City, PC 12345<br>United States</p>
+                    </div>
+                    
+                    <div class="card mb-4">
+                        <h4 class="text-primary mb-2">📧 Email</h4>
+                        <p>
+                            <strong>General Inquiries:</strong> hello@elev8.com<br>
+                            <strong>Orders & Shipping:</strong> orders@elev8.com<br>
+                            <strong>Returns:</strong> returns@elev8.com<br>
+                            <strong>Partnerships:</strong> partners@elev8.com
+                        </p>
+                    </div>
+                    
+                    <div class="card mb-4">
+                        <h4 class="text-primary mb-2">📱 Phone</h4>
+                        <p>
+                            <strong>Customer Service:</strong> 1-800-ELEV8-GO (1-800-353-8246)<br>
+                            <strong>Hours:</strong> Monday-Friday, 9AM-6PM EST<br>
+                            <strong>Saturday:</strong> 10AM-4PM EST
+                        </p>
+                    </div>
+                    
+                    <div class="card">
+                        <h4 class="text-primary mb-2">🌐 Follow Us</h4>
+                        <p>
+                            <a href="#" style="margin-right: 1rem;">Instagram</a>
+                            <a href="#" style="margin-right: 1rem;">TikTok</a>
+                            <a href="#" style="margin-right: 1rem;">YouTube</a>
+                            <a href="#">Twitter</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            
+            <div style="max-width: 700px; margin: 0 auto;">
+                <div class="card mb-3">
+                    <h4 class="text-primary mb-2">How long does shipping take?</h4>
+                    <p>Standard shipping takes 5-7 business days. Express shipping is 2-3 business days. You'll receive tracking information via email.</p>
+                </div>
+                
+                <div class="card mb-3">
+                    <h4 class="text-primary mb-2">Do you offer international shipping?</h4>
+                    <p>Yes! We ship to 50+ countries. International orders may have additional customs fees. Calculate costs at checkout.</p>
+                </div>
+                
+                <div class="card mb-3">
+                    <h4 class="text-primary mb-2">What's your return policy?</h4>
+                    <p>We offer 30-day returns on all unworn items in original packaging. Return shipping is free on orders over $100.</p>
+                </div>
+                
+                <div class="card mb-3">
+                    <h4 class="text-primary mb-2">How should I care for my ELEV8 gear?</h4>
+                    <p>Machine wash cold with similar colors. Use low heat when drying. Avoid fabric softener to maintain moisture-wicking properties.</p>
+                </div>
+                
+                <div class="card mb-3">
+                    <h4 class="text-primary mb-2">Do you offer bulk orders or wholesale?</h4>
+                    <p>Yes! Contact our partnerships team at partners@elev8.com for corporate and wholesale inquiries.</p>
+                </div>
+                
+                <div class="card">
+                    <h4 class="text-primary mb-2">How can I track my order?</h4>
+                    <p>You'll receive a tracking number via email once your order ships. You can also check your order status in your account.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-section">
+                <h4>ELEV8</h4>
+                <p style="font-size: 0.875rem;">Elevate Your Performance™</p>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Shop</h4>
+                <a href="shop.html">All Products</a>
+                <a href="shop.html?category=core">Core Training</a>
+                <a href="shop.html?category=performance">Performance Plus</a>
+                <a href="shop.html?category=recovery">Recovery Essentials</a>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Support</h4>
+                <a href="contact.html">Contact Us</a>
+                <a href="#">Shipping Info</a>
+                <a href="#">Returns</a>
+                <a href="#">FAQ</a>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Company</h4>
+                <a href="about.html">About Us</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms & Conditions</a>
+                <a href="#">Careers</a>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 ELEV8. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+    <script>
+        document.querySelector('form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('Thank you for your message! We\'ll get back to you soon.');
+            e.target.reset();
+        });
+    </script>
+</body>
+</html>

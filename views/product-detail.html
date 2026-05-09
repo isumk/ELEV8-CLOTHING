@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product - ELEV8</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">ELEV8</a>
+                
+                <nav id="main-nav">
+                    <a href="index.html">Home</a>
+                    <a href="shop.html">Shop</a>
+                    <a href="about.html">About</a>
+                    <a href="contact.html">Contact</a>
+                </nav>
+
+                <div class="header-icons">
+                    <button class="icon-btn" title="Search">
+                        <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                        </svg>
+                    </button>
+                    <button class="icon-btn" title="Wishlist">
+                        <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                        </svg>
+                    </button>
+                    <button class="icon-btn" title="Cart" onclick="window.location.href='cart.html'">
+                        <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
+                        </svg>
+                        <span id="cart-count" class="cart-counter hidden">0</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Product Detail -->
+    <section id="product-section" class="section">
+        <!-- Will be populated by JavaScript -->
+    </section>
+
+    <!-- Related Products -->
+    <section class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">You Might Also Like</h2>
+            <div class="grid grid-4" id="related-products">
+                <!-- Will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-section">
+                <h4>ELEV8</h4>
+                <p style="font-size: 0.875rem;">Elevate Your Performance™</p>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Shop</h4>
+                <a href="shop.html">All Products</a>
+                <a href="shop.html?category=core">Core Training</a>
+                <a href="shop.html?category=performance">Performance Plus</a>
+                <a href="shop.html?category=recovery">Recovery Essentials</a>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Support</h4>
+                <a href="contact.html">Contact Us</a>
+                <a href="#">Shipping Info</a>
+                <a href="#">Returns</a>
+                <a href="#">FAQ</a>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Company</h4>
+                <a href="about.html">About Us</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms & Conditions</a>
+                <a href="#">Careers</a>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 ELEV8. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="models/products.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const params = new URLSearchParams(window.location.search);
+            const productId = parseInt(params.get('id')) || 1;
+            
+            const product = productsDatabase.find(p => p.id === productId);
+            
+            if (!product) {
+                document.getElementById('product-section').innerHTML = '<div class="container"><p>Product not found</p></div>';
+                return;
+            }
+
+            // Render product detail
+            const productSection = document.getElementById('product-section');
+            productSection.innerHTML = `
+                <div class="container">
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start;">
+                        <!-- Product Image -->
+                        <div>
+                            <div style="position: relative; overflow: hidden; border-radius: 0.5rem; margin-bottom: 1rem;">
+                                <img src="${product.image}" alt="${product.name}" style="width: 100%; height: auto; display: block;">
+                                ${product.badge ? `<div class="product-badge">${product.badge}</div>` : ''}
+                            </div>
+                        </div>
+
+                        <!-- Product Details -->
+                        <div>
+                            <h1 class="text-primary" style="margin-bottom: 1rem;">${product.name}</h1>
+                            
+                            <div class="product-rating mb-3">
+                                <span class="stars">★★★★★</span>
+                                <span class="review-count">(${product.reviews} reviews)</span>
+                            </div>
+
+                            <p class="product-price mb-3">$${product.price}</p>
+
+                            <p class="text-secondary mb-3">${product.description}</p>
+
+                            <!-- Colors -->
+                            <div class="mb-4">
+                                <label style="display: block; font-weight: 600; margin-bottom: 0.5rem; color: var(--elev8-dark-blue);">Color</label>
+                                <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+                                    ${product.colors.map((color, idx) => `
+                                        <button style="padding: 0.5rem 1rem; border: 1px solid var(--elev8-border-gray); border-radius: 0.5rem; cursor: pointer; ${idx === 0 ? 'background-color: var(--elev8-dark-blue); color: white; border-color: var(--elev8-dark-blue);' : ''}">
+                                            ${color}
+                                        </button>
+                                    `).join('')}
+                                </div>
+                            </div>
+
+                            <!-- Sizes -->
+                            <div class="mb-4">
+                                <label style="display: block; font-weight: 600; margin-bottom: 0.5rem; color: var(--elev8-dark-blue);">Size</label>
+                                <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+                                    ${product.sizes.map((size, idx) => `
+                                        <button style="padding: 0.5rem 1rem; border: 1px solid var(--elev8-border-gray); border-radius: 0.5rem; cursor: pointer; ${idx === 0 ? 'background-color: var(--elev8-dark-blue); color: white; border-color: var(--elev8-dark-blue);' : ''}">
+                                            ${size}
+                                        </button>
+                                    `).join('')}
+                                </div>
+                            </div>
+
+                            <!-- Quantity -->
+                            <div class="mb-4">
+                                <label style="display: block; font-weight: 600; margin-bottom: 0.5rem; color: var(--elev8-dark-blue);">Quantity</label>
+                                <div style="display: flex; align-items: center; gap: 0.5rem;">
+                                    <button onclick="this.nextElementSibling.value--" style="width: 40px; padding: 0.5rem; border: 1px solid var(--elev8-border-gray); border-radius: 0.5rem;">−</button>
+                                    <input type="number" value="1" min="1" style="width: 60px; padding: 0.5rem; border: 1px solid var(--elev8-border-gray); border-radius: 0.5rem; text-align: center;">
+                                    <button onclick="this.previousElementSibling.value++" style="width: 40px; padding: 0.5rem; border: 1px solid var(--elev8-border-gray); border-radius: 0.5rem;">+</button>
+                                </div>
+                            </div>
+
+                            <!-- Buttons -->
+                            <div style="display: flex; gap: 1rem;">
+                                <button class="btn btn-primary flex-1 add-to-cart-btn" data-product-id="${product.id}" data-product-name="${product.name}" data-product-price="$${product.price}" data-product-image="${product.image}">
+                                    Add to Cart
+                                </button>
+                                <button class="btn btn-outline">
+                                    ♡ Wishlist
+                                </button>
+                            </div>
+
+                            <!-- Features -->
+                            <div style="margin-top: 2rem; padding-top: 2rem; border-top: 1px solid var(--elev8-border-gray);">
+                                <h4 class="text-primary mb-2">Key Features</h4>
+                                <ul style="list-style: none; padding: 0;">
+                                    ${product.features.map(feature => `
+                                        <li style="padding: 0.5rem 0; color: var(--elev8-text-secondary);">✓ ${feature}</li>
+                                    `).join('')}
+                                </ul>
+                            </div>
+
+                            <!-- SKU -->
+                            <div style="margin-top: 1rem; padding: 1rem; background-color: var(--elev8-light-gray); border-radius: 0.5rem;">
+                                <p style="font-size: 0.875rem; color: var(--elev8-text-secondary);"><strong>SKU:</strong> ${product.sku}</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `;
+
+            // Render related products
+            const relatedProducts = productsDatabase
+                .filter(p => p.category === product.category && p.id !== product.id)
+                .slice(0, 4);
+
+            const relatedContainer = document.getElementById('related-products');
+            relatedProducts.forEach(relProduct => {
+                const card = document.createElement('div');
+                card.className = 'product-card';
+                card.innerHTML = `
+                    <div class="product-image">
+                        <img src="${relProduct.image}" alt="${relProduct.name}" loading="lazy">
+                        ${relProduct.badge ? `<div class="product-badge">${relProduct.badge}</div>` : ''}
+                    </div>
+                    <div class="product-content">
+                        <h3 class="product-title">${relProduct.name}</h3>
+                        <div class="product-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="review-count">(${relProduct.reviews})</span>
+                        </div>
+                        <p class="product-price">$${relProduct.price}</p>
+                        <button class="btn btn-primary w-full add-to-cart-btn" data-product-id="${relProduct.id}" data-product-name="${relProduct.name}" data-product-price="$${relProduct.price}" data-product-image="${relProduct.image}">
+                            Add to Cart
+                        </button>
+                    </div>
+                `;
+                card.style.cursor = 'pointer';
+                card.addEventListener('click', (e) => {
+                    if (!e.target.closest('button')) {
+                        window.location.href = `product-detail.html?id=${relProduct.id}`;
+                    }
+                });
+                relatedContainer.appendChild(card);
+            });
+
+            // Initialize controller
+            window.productController.attachEventListeners();
+        });
+    </script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

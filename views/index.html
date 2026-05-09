@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ELEV8 - Premium Performance Gym Wear</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">ELEV8</a>
+                
+                <nav id="main-nav">
+                    <a href="index.html">Home</a>
+                    <a href="shop.html">Shop</a>
+                    <a href="about.html">About</a>
+                    <a href="contact.html">Contact</a>
+                </nav>
+
+                <div class="header-icons">
+                    <button class="icon-btn" title="Search">
+                        <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                        </svg>
+                    </button>
+                    <button class="icon-btn" title="Wishlist">
+                        <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                        </svg>
+                    </button>
+                    <button class="icon-btn" title="Cart" onclick="window.location.href='cart.html'">
+                        <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
+                        </svg>
+                        <span id="cart-count" class="cart-counter hidden">0</span>
+                    </button>
+                    <button class="icon-btn" id="mobile-menu-btn" style="display: none;">
+                        <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Menu -->
+            <nav id="mobile-menu" class="hidden" style="padding: 1rem 0; border-top: 1px solid var(--elev8-border-gray);">
+                <a href="index.html" class="block py-2 text-sm">Home</a>
+                <a href="shop.html" class="block py-2 text-sm">Shop</a>
+                <a href="about.html" class="block py-2 text-sm">About</a>
+                <a href="contact.html" class="block py-2 text-sm">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content fade-in">
+                <h1>Elevate Your Performance</h1>
+                <p>Premium technical gym wear engineered for all fitness levels</p>
+                <div class="hero-buttons">
+                    <a href="shop.html" class="btn btn-primary">Shop Now</a>
+                    <a href="#collections" class="btn btn-white">Explore Collections</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section bg-light">
+        <div class="container">
+            <div class="grid grid-3">
+                <div class="card text-center fade-in">
+                    <div style="font-size: 2.5rem; margin-bottom: 1rem;">⚡</div>
+                    <h4>High-Tech Fabrics</h4>
+                    <p>Advanced moisture-wicking technology keeps you dry</p>
+                </div>
+                <div class="card text-center fade-in">
+                    <div style="font-size: 2.5rem; margin-bottom: 1rem;">⭐</div>
+                    <h4>Premium Quality</h4>
+                    <p>Built to last through intense training sessions</p>
+                </div>
+                <div class="card text-center fade-in">
+                    <div style="font-size: 2.5rem; margin-bottom: 1rem;">✨</div>
+                    <h4>Ergonomic Design</h4>
+                    <p>Optimized for movement and maximum comfort</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Collections -->
+    <section id="collections" class="section">
+        <div class="container">
+            <h2 class="section-title">Featured Collections</h2>
+            <p class="section-subtitle">Discover our premium product ranges</p>
+            
+            <div class="grid grid-3">
+                <a href="shop.html?category=core" class="card text-center hover:shadow-lg transition">
+                    <div style="font-size: 3rem; margin-bottom: 1rem;">👕</div>
+                    <h4 class="text-primary">Core Training</h4>
+                    <p>Essential basics engineered with high-tech fabrics</p>
+                </a>
+                
+                <a href="shop.html?category=performance" class="card text-center hover:shadow-lg transition">
+                    <div style="font-size: 3rem; margin-bottom: 1rem;">🎯</div>
+                    <h4 class="text-primary">Performance Plus</h4>
+                    <p>Advanced technical wear for serious athletes</p>
+                </a>
+                
+                <a href="shop.html?category=recovery" class="card text-center hover:shadow-lg transition">
+                    <div style="font-size: 3rem; margin-bottom: 1rem;">🛋️</div>
+                    <h4 class="text-primary">Recovery Essentials</h4>
+                    <p>Comfortable pieces for rest days and recovery</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose ELEV8 -->
+    <section class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Why Choose ELEV8</h2>
+            
+            <div class="grid grid-2">
+                <div class="card">
+                    <h4 class="text-primary mb-2">✓ High-Tech Fabrics</h4>
+                    <p>Advanced moisture-wicking, breathable materials engineered for peak performance</p>
+                </div>
+                
+                <div class="card">
+                    <h4 class="text-primary mb-2">✓ Ergonomic Design</h4>
+                    <p>Every seam optimized for movement and comfort during intense training</p>
+                </div>
+                
+                <div class="card">
+                    <h4 class="text-primary mb-2">✓ Premium Quality</h4>
+                    <p>Built to last with durable construction that handles your toughest workouts</p>
+                </div>
+                
+                <div class="card">
+                    <h4 class="text-primary mb-2">✓ Accessible Luxury</h4>
+                    <p>Premium engineering at prices that don't sacrifice your fitness budget</p>
+                </div>
+                
+                <div class="card">
+                    <h4 class="text-primary mb-2">✓ All Levels Welcome</h4>
+                    <p>Whether starting your journey or pushing PRs, ELEV8 is for you</p>
+                </div>
+                
+                <div class="card">
+                    <h4 class="text-primary mb-2">✓ Minimalist Aesthetic</h4>
+                    <p>Timeless design that works in the gym and translates to everyday style</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">What Athletes Are Saying</h2>
+            
+            <div class="grid grid-3">
+                <div class="card">
+                    <div class="mb-3" style="color: #fbbf24;">★★★★★</div>
+                    <p class="mb-4" style="font-style: italic;">"ELEV8 is the only brand I recommend to my clients. The quality is unmatched."</p>
+                    <div class="flex gap-3 items-center">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=50&h=50&fit=crop" alt="Sarah" style="width: 50px; height: 50px; border-radius: 50%; object-fit: cover;">
+                        <div>
+                            <p style="font-weight: 600; color: var(--elev8-dark-blue);">Sarah Mitchell</p>
+                            <p class="text-secondary text-sm">Personal Trainer</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <div class="mb-3" style="color: #fbbf24;">★★★★★</div>
+                    <p class="mb-4" style="font-style: italic;">"Finally found gym wear that looks premium and performs even better."</p>
+                    <div class="flex gap-3 items-center">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=50&h=50&fit=crop" alt="James" style="width: 50px; height: 50px; border-radius: 50%; object-fit: cover;">
+                        <div>
+                            <p style="font-weight: 600; color: var(--elev8-dark-blue);">James Chen</p>
+                            <p class="text-secondary text-sm">Fitness Enthusiast</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <div class="mb-3" style="color: #fbbf24;">★★★★★</div>
+                    <p class="mb-4" style="font-style: italic;">"ELEV8 made me feel confident starting my fitness journey. Highly recommend!"</p>
+                    <div class="flex gap-3 items-center">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=50&h=50&fit=crop" alt="Maya" style="width: 50px; height: 50px; border-radius: 50%; object-fit: cover;">
+                        <div>
+                            <p style="font-weight: 600; color: var(--elev8-dark-blue);">Maya Patel</p>
+                            <p class="text-secondary text-sm">Beginner Athlete</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="section" style="background: linear-gradient(135deg, var(--elev8-dark-blue) 0%, #185fa5 100%); color: white;">
+        <div class="container">
+            <div style="max-width: 500px; margin: 0 auto; text-align: center;">
+                <h2 style="color: white; margin-bottom: 1rem;">Join the ELEV8 Community</h2>
+                <p style="margin-bottom: 2rem;">Get exclusive early access, fitness tips, and insider discounts</p>
+                
+                <form id="newsletter-form" style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+                    <input 
+                        type="email" 
+                        placeholder="Enter your email" 
+                        required 
+                        style="flex: 1; min-width: 200px; padding: 0.75rem; border: none; border-radius: 0.5rem;"
+                    >
+                    <button type="submit" class="btn btn-white" style="white-space: nowrap;">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-section">
+                <h4>ELEV8</h4>
+                <p style="font-size: 0.875rem;">Elevate Your Performance™</p>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Shop</h4>
+                <a href="shop.html">All Products</a>
+                <a href="shop.html?category=core">Core Training</a>
+                <a href="shop.html?category=performance">Performance Plus</a>
+                <a href="shop.html?category=recovery">Recovery Essentials</a>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Support</h4>
+                <a href="contact.html">Contact Us</a>
+                <a href="#">Shipping Info</a>
+                <a href="#">Returns</a>
+                <a href="#">FAQ</a>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Company</h4>
+                <a href="about.html">About Us</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms & Conditions</a>
+                <a href="#">Careers</a>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 ELEV8. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

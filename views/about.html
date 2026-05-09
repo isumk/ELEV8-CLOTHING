@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - ELEV8 Premium Gym Wear</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">ELEV8</a>
+                
+                <nav id="main-nav">
+                    <a href="index.html">Home</a>
+                    <a href="shop.html">Shop</a>
+                    <a href="about.html" style="color: var(--elev8-accent-blue); font-weight: 600;">About</a>
+                    <a href="contact.html">Contact</a>
+                </nav>
+
+                <div class="header-icons">
+                    <button class="icon-btn" title="Search">
+                        <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                        </svg>
+                    </button>
+                    <button class="icon-btn" title="Wishlist">
+                        <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                        </svg>
+                    </button>
+                    <button class="icon-btn" title="Cart" onclick="window.location.href='cart.html'">
+                        <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
+                        </svg>
+                        <span id="cart-count" class="cart-counter hidden">0</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section style="background: linear-gradient(135deg, var(--elev8-dark-blue) 0%, #185fa5 100%); color: white; padding: 3rem 0; text-align: center;">
+        <div class="container">
+            <h1>About ELEV8</h1>
+            <p style="color: rgba(255, 255, 255, 0.9); margin-top: 0.5rem;">Our story, mission, and values</p>
+        </div>
+    </section>
+
+    <!-- Our Story -->
+    <section class="section">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center;">
+                <div>
+                    <h2 class="text-primary mb-4">Our Story</h2>
+                    <p class="mb-3">
+                        ELEV8 was born from a simple frustration: we couldn't find gym wear that combined premium quality, technical performance, and accessible pricing. Three friends—an athlete, a Student, and an engineer—decided to change that.
+                    </p>
+                    <p class="mb-3">
+                        We spent many cigarettes researching advanced fabrics, testing compression technology, and perfecting fit. The result? ELEV8. A brand that respects your dedication to fitness by delivering gear that performs as hard as you do.
+                    </p>
+                    <p>
+                        Today, ELEV8 is more than just clothes—it's a community of athletes, fitness enthusiasts, and anyone committed to elevating their performance.
+                    </p>
+                </div>
+                <div style="background: var(--elev8-light-gray); height: 400px; border-radius: 0.5rem; display: flex; align-items: center; justify-content: center; color: var(--elev8-text-secondary);">
+                    <img src="../assets/images/Uss.png" alt="Our Story" style="width: 100%; height: 100%; object-fit: cover; border-radius: 0.5rem;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Mission -->
+    <section class="section bg-light">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center;">
+                <div style="background: var(--elev8-light-gray); height: 400px; border-radius: 0.5rem; display: flex; align-items: center; justify-content: center; color: var(--elev8-text-secondary); order: 2;">
+                    <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=500&h=400&fit=crop" alt="Our Mission" style="width: 100%; height: 100%; object-fit: cover; border-radius: 0.5rem;">
+                </div>
+                <div style="order: 1;">
+                    <h2 class="text-primary mb-4">Our Mission</h2>
+                    <p style="font-weight: 600; color: var(--elev8-accent-blue); margin-bottom: 1rem;">
+                        "Elevate your ascent."
+                    </p>
+                    <p class="mb-3">
+                        We empower athletes at every level to reach peak performance through premium, technically-engineered clothing that merges function with timeless design.
+                    </p>
+                    <p>
+                        Our mission is to remove barriers to premium fitness wear by offering exceptional quality at accessible prices. We believe you shouldn't have to choose between performance and affordability.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Values -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Our Core Values</h2>
+            
+            <div class="grid grid-3">
+                <div class="card text-center">
+                    <div style="font-size: 3rem; margin-bottom: 1rem;"></div>
+                    <h4 class="text-primary">Performance First</h4>
+                    <p>Every product engineered with high-tech fabrics and ergonomic design for optimal training</p>
+                </div>
+                
+                <div class="card text-center">
+                    <div style="font-size: 3rem; margin-bottom: 1rem;"></div>
+                    <h4 class="text-primary">Community Driven</h4>
+                    <p>Built by athletes, for athletes. We listen to feedback and continuously improve</p>
+                </div>
+                
+                <div class="card text-center">
+                    <div style="font-size: 3rem; margin-bottom: 1rem;"></div>
+                    <h4 class="text-primary">Sustainable Impact</h4>
+                    <p>Committed to ethical manufacturing and environmentally responsible practices</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Meet the Founders</h2>
+            
+            <div class="grid grid-3">
+                <div class="card text-center">
+                    <div style="width: 150px; height: 150px; margin: 0 auto 1rem; background: var(--elev8-light-gray); border-radius: 50%; overflow: hidden;">
+                       <img src="../assets/images/Talun.png" alt="Talun" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <h4 class="text-primary">Talun</h4>
+                    <p style="font-size: 0.875rem; color: var(--elev8-text-secondary); margin-bottom: 0.5rem;">Founder & Chief Athlete</p>
+                    <p>Competitive athlete with 10+ years experience. Drives product innovation and performance testing.</p>
+                </div>
+                
+                <div class="card text-center">
+                    <div style="width: 150px; height: 150px; margin: 0 auto 1rem; background: var(--elev8-light-gray); border-radius: 50%; overflow: hidden;">
+                        <img src="../assets/images/Pasiya.png" alt="Pasindu" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <h4 class="text-primary">Pasindu</h4>
+                    <p style="font-size: 0.875rem; color: var(--elev8-text-secondary); margin-bottom: 0.5rem;">Founder & Design Lead</p>
+                    <p>Ape eka with passion for minimalism. Creates our timeless aesthetic and collections.</p>
+                </div>
+                
+                <div class="card text-center">
+                    <div style="width: 150px; height: 150px; margin: 0 auto 1rem; background: var(--elev8-light-gray); border-radius: 50%; overflow: hidden;">
+                        <img src="../assets/images/isum.png" alt="isum" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <h4 class="text-primary">Isum</h4>
+                    <p style="font-size: 0.875rem; color: var(--elev8-text-secondary); margin-bottom: 0.5rem;">Founder & Tech Engineer</p>
+                    <p> engineer specializing in technicals and logistics. Ensures premium quality on every product.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section" style="background: linear-gradient(135deg, var(--elev8-dark-blue) 0%, #185fa5 100%); color: white; text-align: center;">
+        <div class="container">
+            <h2 style="color: white;">Ready to Elevate?</h2>
+            <p style="color: rgba(255, 255, 255, 0.9); margin: 1rem 0 2rem;">Join thousands of athletes who've already elevated their performance</p>
+            <a href="shop.html" class="btn btn-white">Explore Our Collections</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-section">
+                <h4>ELEV8</h4>
+                <p style="font-size: 0.875rem;">Elevate Your Performance™</p>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Shop</h4>
+                <a href="shop.html">All Products</a>
+                <a href="shop.html?category=core">Core Training</a>
+                <a href="shop.html?category=performance">Performance Plus</a>
+                <a href="shop.html?category=recovery">Recovery Essentials</a>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Support</h4>
+                <a href="contact.html">Contact Us</a>
+                <a href="#">Shipping Info</a>
+                <a href="#">Returns</a>
+                <a href="#">FAQ</a>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Company</h4>
+                <a href="about.html">About Us</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms & Conditions</a>
+                <a href="#">Careers</a>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 ELEV8. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

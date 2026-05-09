@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop - ELEV8 Premium Gym Wear</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">ELEV8</a>
+                
+                <nav id="main-nav">
+                    <a href="index.html">Home</a>
+                    <a href="shop.html" style="color: var(--elev8-accent-blue); font-weight: 600;">Shop</a>
+                    <a href="about.html">About</a>
+                    <a href="contact.html">Contact</a>
+                </nav>
+
+                <div class="header-icons">
+                    <button class="icon-btn" title="Search">
+                        <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                        </svg>
+                    </button>
+                    <button class="icon-btn" title="Wishlist">
+                        <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                        </svg>
+                    </button>
+                    <button class="icon-btn" title="Cart" onclick="window.location.href='cart.html'">
+                        <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
+                        </svg>
+                        <span id="cart-count" class="cart-counter hidden">0</span>
+                    </button>
+                    <button class="icon-btn" id="mobile-menu-btn" style="display: none;">
+                        <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Menu -->
+            <nav id="mobile-menu" class="hidden" style="padding: 1rem 0; border-top: 1px solid var(--elev8-border-gray);">
+                <a href="index.html" class="block py-2 text-sm">Home</a>
+                <a href="shop.html" class="block py-2 text-sm">Shop</a>
+                <a href="about.html" class="block py-2 text-sm">About</a>
+                <a href="contact.html" class="block py-2 text-sm">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section style="background: linear-gradient(135deg, var(--elev8-dark-blue) 0%, #185fa5 100%); color: white; padding: 3rem 0; text-align: center;">
+        <div class="container">
+            <h1>Shop ELEV8</h1>
+            <p style="color: rgba(255, 255, 255, 0.9); margin-top: 0.5rem;">Discover our premium collections</p>
+        </div>
+    </section>
+
+    <!-- Shop Section -->
+    <section class="section">
+        <div class="container">
+            <!-- Filters & Sorting -->
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem; flex-wrap: wrap; gap: 1rem;">
+                <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+                    <button data-filter="all" class="btn btn-secondary active" style="background-color: var(--elev8-dark-blue);">All Products</button>
+                    <button data-filter="core" class="btn btn-outline">Core Training</button>
+                    <button data-filter="performance" class="btn btn-outline">Performance</button>
+                    <button data-filter="recovery" class="btn btn-outline">Recovery</button>
+                </div>
+                
+                <div>
+                    <select id="sort-select" style="padding: 0.75rem; border: 1px solid var(--elev8-border-gray); border-radius: 0.5rem;">
+                        <option value="featured">Featured</option>
+                        <option value="newest">Newest</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                        <option value="rating">Top Rated</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="grid grid-4" data-products-container>
+                <!-- Products will be inserted here by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-section">
+                <h4>ELEV8</h4>
+                <p style="font-size: 0.875rem;">Elevate Your Performance™</p>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Shop</h4>
+                <a href="shop.html">All Products</a>
+                <a href="shop.html?category=core">Core Training</a>
+                <a href="shop.html?category=performance">Performance Plus</a>
+                <a href="shop.html?category=recovery">Recovery Essentials</a>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Support</h4>
+                <a href="contact.html">Contact Us</a>
+                <a href="#">Shipping Info</a>
+                <a href="#">Returns</a>
+                <a href="#">FAQ</a>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Company</h4>
+                <a href="about.html">About Us</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms & Conditions</a>
+                <a href="#">Careers</a>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 ELEV8. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="models/products.js"></script>
+    <script>
+        // Load products on page load
+        document.addEventListener('DOMContentLoaded', () => {
+            const productsContainer = document.querySelector('[data-products-container]');
+            
+            productsDatabase.forEach(product => {
+                const productCard = document.createElement('div');
+                productCard.className = 'product-card fade-in';
+                productCard.setAttribute('data-category', product.category);
+                productCard.setAttribute('data-price', product.price);
+                productCard.setAttribute('data-rating', product.rating);
+                productCard.setAttribute('data-id', product.id);
+                
+                productCard.innerHTML = `
+                    <div class="product-image">
+                        <img src="${product.image}" alt="${product.name}" loading="lazy">
+                        ${product.badge ? `<div class="product-badge">${product.badge}</div>` : ''}
+                        <button class="icon-btn wishlist-btn" style="position: absolute; top: 1rem; left: 1rem; background: white; border-radius: 50%; padding: 0.75rem;">
+                            <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="product-content">
+                        <h3 class="product-title">${product.name}</h3>
+                        <div class="product-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="review-count">(${product.reviews})</span>
+                        </div>
+                        <p class="product-price">$${product.price}</p>
+                        <button class="btn btn-primary w-full add-to-cart-btn" data-product-id="${product.id}" data-product-name="${product.name}" data-product-price="$${product.price}" data-product-image="${product.image}">
+                            Add to Cart
+                        </button>
+                    </div>
+                `;
+                
+                productCard.style.cursor = 'pointer';
+                productCard.addEventListener('click', (e) => {
+                    if (!e.target.closest('button')) {
+                        window.location.href = `product-detail.html?id=${product.id}`;
+                    }
+                });
+                
+                productsContainer.appendChild(productCard);
+            });
+
+            // Check URL for filter
+            const params = new URLSearchParams(window.location.search);
+            const category = params.get('category');
+            if (category) {
+                window.productController.filterProducts(category);
+                document.querySelector(`[data-filter="${category}"]`).classList.add('active');
+            }
+        });
+    </script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
